@@ -7,7 +7,6 @@ One injection payload breaks in six databases
 
 * Partially solved:  5 / 17
 * Completely solved: 0 / 17
-
 * Automated tools usually use different patterns (a.k.a. dorks) to detect different systems
   * e.g. `COERCIBILITY()` is unique to MySQL
 * Is there a wildcard pattern that fits to many systems?

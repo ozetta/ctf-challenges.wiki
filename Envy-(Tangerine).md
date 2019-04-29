@@ -34,7 +34,7 @@ Solved: 1 / 32
 * Otherwise it will display the source code of the script
 
 ### Description
-Originally, Envy's fruit should be grapes (i.e. sour grapes). But grape is used for wrath as well, so I chose another one. As someone suggested that I'm Hong Kong's Orange (i.e. Orange Tsai), so I used tangerine, which is the emoji used by him, for the challenge to show that I envy him (probably? I work in academia so I should "envy" John von Neumann...) 
+Originally, Envy's fruit should be grapes (i.e. sour grapes). But grape is used for wrath as well, so I chose another one. As someone suggested that I'm Hong Kong's Orange (i.e. Orange Tsai), so I used tangerine, which is the emoji used by him, for the challenge to show that I envy him (probably? I work in academia so I should "envy" John von Neumann instead). 
 
 Unlike other sins, you need other person to be envious (You won't envy yourself I guess). The major issue in CTFs that involves third party is plagiarism, and I have seen quite a number of CTFs that directly copy questions from others. When a complicated question is solved within a few minutes, it turns out that the solution is finding the flag from Google. Anyway, I don't like plagiarism, but to show the idea, I borrow some techniques related to Orange for this question. It also happens in [CSAW CTF Qual 2017](https://ctftime.org/task/4645) and it is totally fine.   
 

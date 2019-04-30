@@ -36,4 +36,4 @@ Of course it will be very interesting if the RCE is triggered when the database 
 </details>
 
 ### Write-ups
-No one plays
+No One Plays

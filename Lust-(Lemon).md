@@ -30,15 +30,13 @@ stream_filter_register("xor.*","xor_filter");
 
 Solved: 0 / 32
 
+* PHP filter chain from nothing
+
 ### Description
-??
+Will have if someone plays.
 
 ### Official Solution
-<details><summary>Spoiler alert</summary>
-
-??
-
-</details>
+(This challenge leaves as an exercise for the readers.)
 
 ### Write-ups
 No One Plays

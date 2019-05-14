@@ -33,10 +33,18 @@ Solved: 0 / 32
 * PHP filter chain from nothing
 
 ### Description
-Will have if someone plays.
+As claimed by OOO, CTF should be with [*Inclusivity*](https://www.oooverflow.io/philosophy.html#our-philosophy) (笑). Yes. Everyone without the knowledge (and computation resources or specialized tools) with be included for embarrassment. It may be a good idea to simple avoid these as they are not intended to be solved within the competition time frame anyway. Even worse, when you read the write-up, you found yourself look like Nick Young in Internet memes. We will see: 
 
 ### Official Solution
-(This challenge leaves as an exercise for the readers.)
+<details><summary>Spoiler alert</summary>
+
+```
+🍋=php://filter/zlib.deflate/convert.iconv.UTF-8%252fUTF-32LE/xor.??=`$_`;/resource=php://temp;/*h
+```
+
+* Yes that's the write-up. Study yourself.
+</details>
+
 
 ### Write-ups
 No One Plays
